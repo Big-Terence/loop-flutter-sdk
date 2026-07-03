@@ -1,0 +1,32 @@
+name: loop_flutter
+description: Loop SDK for Flutter — push notification lifecycle analytics, opt-out model, consent management.
+version: 0.1.0
+homepage: https://github.com/Big-Terence/loop
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  flutter_secure_storage: ^9.0.0
+  firebase_messaging: ^15.0.0
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.9
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.loop.flutter
+        pluginClass: LoopFlutterPlugin
+      ios:
+        pluginClass: LoopFlutterPlugin
